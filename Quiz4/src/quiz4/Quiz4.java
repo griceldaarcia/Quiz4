@@ -1,0 +1,12 @@
+package quiz4;
+
+public class Quiz4 {
+
+    public static void main(String[] args) {
+        saludar("Azucena");
+    }
+    public static void saludar(String nombre) {
+        System.out.println("Hola, " + nombre + "! Bienvenida a nuestro proyecto colaborativo!");
+    }
+}
+
